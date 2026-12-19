@@ -6,7 +6,7 @@ Android Developer · Web Developer · AI Enthusiast · Content Creator · Gamer
 
 Building creative digital experiences through technology, design and innovation.
 
-""YouTube" (https://img.shields.io/badge/YouTube-GW IMRAN-FF0000?style=for-the-badge&logo=youtube&logoColor=white)" (https://www.youtube.com/@GW_IMRAN)
+""YouTube" (https://img.shields.io/badge/YouTube-GW_IMRAN-FF0000?style=for-the-badge&logo=youtube&logoColor=white)" (https://www.youtube.com/@GW_IMRAN)
 ""Instagram" (https://img.shields.io/badge/Instagram-gw__imran__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://www.instagram.com/gw_imran_23/)
 ""Facebook" (https://img.shields.io/badge/Facebook-GW_IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white)" (https://www.facebook.com/gwimran23/)
 
