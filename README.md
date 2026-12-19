@@ -13,7 +13,6 @@ Building creative digital experiences through technology, design and innovation.
 </div>---
 
 👨‍💻 About Me
-
 I'm GW IMRAN, a developer, digital creator and gaming enthusiast from India. I enjoy turning creative ideas into functional digital products using modern technologies and AI-powered development tools.
 
 My interests include Android application development, website development, UI/UX design, AI tools, gaming and digital content creation.
@@ -27,16 +26,12 @@ My interests include Android application development, website development, UI/UX
 - ⚡ Fun Fact: I love transforming simple ideas into something creative and useful.
 
 🚀 My Projects
-
 Project| Description
 🎧 Slowedfy| A platform for creating Slowed + Reverb music.
 ✨ Restyle Text| A creative text styling and symbol utility project.
-🛒 TG Shop| An Amazon affiliate product-sharing website.
-🎵 Musicals| An offline-focused music player for Android.
 🌐 Personal Projects| Websites, experiments and other digital creations.
 
 🤖 My AI-Powered Development Workflow
-
 I enjoy using AI tools to speed up development, explore ideas and improve my projects.
 
 Step| Process
@@ -48,7 +43,6 @@ Step| Process
 06. Publish| Deploy websites and share completed projects.
 
 AI Tools & Platforms
-
 - ChatGPT
 - Google Gemini
 - Claude
@@ -56,7 +50,6 @@ AI Tools & Platforms
 - AI-powered coding assistants
 
 💻 Tech Stack & Interests
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,kotlin,java,dart,flutter,firebase,py,php,bootstrap,tailwind,wordpress,vercel,cloudflare,supabase,mysql,sqlite,git,github,figma,ps,pr,unity,unreal&perline=9" alt="Technology stack">
 </p>Category| Technologies & Tools
@@ -71,14 +64,14 @@ Design & Editing| Figma, Photoshop, Premiere Pro
 Gaming & Creative| Unity, Unreal Engine
 
 📊 GitHub Statistics
-
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="TG IMRAN GitHub Statistics">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
 </p><p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="TG IMRAN GitHub Contribution Streak">
-</p>🌐 Find Me Online
+</p>
 
+🌐 Find Me Online
 Platform| Profile
 🎬 YouTube| "@GW_IMRAN" (https://www.youtube.com/@GW_IMRAN)
 📸 Instagram| "@gw_imran_23" (https://www.instagram.com/gw_imran_23/)
