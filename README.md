@@ -31,6 +31,8 @@ My interests include Android application development, website development, UI/UX
 Project| Description
 🎧 Slowedfy| A platform for creating Slowed + Reverb music.
 ✨ Restyle Text| A creative text styling and symbol utility project.
+🛒 TG Shop| An Amazon affiliate product-sharing website.
+🎵 Musicals| An offline-focused music player for Android.
 🌐 Personal Projects| Websites, experiments and other digital creations.
 
 🤖 My AI-Powered Development Workflow
@@ -71,19 +73,17 @@ Gaming & Creative| Unity, Unreal Engine
 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="TG IMRAN GitHub Statistics">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
 </p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?username=tgimranE&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="GitHub Contribution Streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="TG IMRAN GitHub Contribution Streak">
 </p>🌐 Find Me Online
 
-
 Platform| Profile
-🎬 YouTube|@GW_IMRAN" https://www.youtube.com/@GW_IMRAN
-📸 Instagram| "@gw_imran_23" https://www.instagram.com/gw_imran_23/
-📘 Facebook| "@gwimran23" https://www.facebook.com/gwimran23/
-💻 GitHub| "@tgimran" https://github.com/@tgimran
-
+🎬 YouTube| "@GW_IMRAN" (https://www.youtube.com/@GW_IMRAN)
+📸 Instagram| "@gw_imran_23" (https://www.instagram.com/gw_imran_23/)
+📘 Facebook| "@gwimran23" (https://www.facebook.com/gwimran23/)
+💻 GitHub| "@tgimran" (https://github.com/tgimran)
 
 ❤️ Support My Work
 
@@ -97,6 +97,8 @@ Your support motivates me to create more applications, websites and creative dig
 
 Thanks for visiting my GitHub profile! ⭐
 
-Feel free to explore my repositories, check out my projects and connect with me
+Feel free to explore my repositories, check out my projects and connect with me.
+
+© GW IMRAN · Made with ❤️ in India
 
 </div>
