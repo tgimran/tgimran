@@ -22,7 +22,6 @@ My interests include Android application development, website development, UI/UX
 - 🚀 Building: Musicals, Slowedfy, TG Shop and other personal projects.
 - 🤖 AI & Technology: Exploring AI-assisted coding and modern development workflows.
 - 🎨 Design Interests: Premium UI, Liquid Glass, Glassmorphism and iOS-inspired interfaces.
-- 🎮 Gaming: Gaming content, Free Fire and digital entertainment.
 - 🌱 Learning: Android development, web technologies, AI and creative design.
 - 💬 Ask Me About: Android apps, websites, AI tools, UI design and gaming.
 - ⚡ Fun Fact: I love transforming simple ideas into something creative and useful.
@@ -30,9 +29,7 @@ My interests include Android application development, website development, UI/UX
 🚀 My Projects
 
 Project| Description
-🎵 Musicals| A lightweight, offline-focused music player for Android.
 🎧 Slowedfy| A platform for creating Slowed + Reverb music.
-🛒 TG Shop| An Amazon affiliate product-sharing website.
 ✨ Restyle Text| A creative text styling and symbol utility project.
 🌐 Personal Projects| Websites, experiments and other digital creations.
 
@@ -81,10 +78,10 @@ Gaming & Creative| Unity, Unreal Engine
 </p>🌐 Find Me Online
 
 Platform| Profile
-🎬 YouTube| "GW IMRAN" (https://www.youtube.com/@GW_IMRAN)
-📸 Instagram| "@gw_imran_23" (https://www.instagram.com/gw_imran_23/)
-📘 Facebook| "GW IMRAN" (https://www.facebook.com/gwimran23/)
-💻 GitHub| "TG IMRAN" (https://github.com/YOUR_GITHUB_USERNAME)
+🎬 YouTube| "@GW_IMRAN" https://www.youtube.com/@GW_IMRAN
+📸 Instagram| "@gw_imran_23" https://www.instagram.com/gw_imran_23/
+📘 Facebook| "@gwimran23" https://www.facebook.com/gwimran23/
+💻 GitHub| "@tgimran" https://github.com/@tgimran
 
 ❤️ Support My Work
 
@@ -98,10 +95,6 @@ Your support motivates me to create more applications, websites and creative dig
 
 Thanks for visiting my GitHub profile! ⭐
 
-Feel free to explore my repositories, check out my projects and connect with me.
-
-© 2026 GW IMRAN · Made with ❤️ in India
-
-Developed and maintained by GW IMRAN
+Feel free to explore my repositories, check out my projects and connect with me
 
 </div>
