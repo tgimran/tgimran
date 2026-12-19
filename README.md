@@ -74,7 +74,7 @@ Gaming & Creative| Unity, Unreal Engine
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
 </p><p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimranE&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="GitHub Contribution Streak">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?username=tgimranE&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="GitHub Contribution Streak">
 </p>🌐 Find Me Online
 
 Platform| Profile
