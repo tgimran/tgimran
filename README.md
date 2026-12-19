@@ -78,7 +78,7 @@ Gaming & Creative| Unity, Unreal Engine
 </p>🌐 Find Me Online
 
 Platform| Profile
-🎬 YouTube| "@GW_IMRAN" https://www.youtube.com/@GW_IMRAN
+🎬 YouTube|@GW_IMRAN" https://www.youtube.com/@GW_IMRAN
 📸 Instagram| "@gw_imran_23" https://www.instagram.com/gw_imran_23/
 📘 Facebook| "@gwimran23" https://www.facebook.com/gwimran23/
 💻 GitHub| "@tgimran" https://github.com/@tgimran
