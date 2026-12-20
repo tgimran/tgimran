@@ -1,6 +1,4 @@
-<div align="center"><a href="https://www.youtube.com/@GW_IMRAN">
-  <img src="./assets/tg-imran-banner.png" width="100%" alt="TG IMRAN - Developer, Creator and Gamer">
-</a><br>TG IMRAN
+![Logo](https://github.com/tgimran/tgimran/blob/main/tg-imran-banner.png.jpg)
 
 AI-Agent Developer · Android · Creator · Gamer · Editor
 
