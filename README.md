@@ -22,7 +22,7 @@ My interests include Android application development, website development, UI/UX
 - 🤖 AI & Technology: Exploring AI-assisted coding and modern development workflows.
 - 🎨 Design Interests: Premium UI, Liquid Glass, Glassmorphism and iOS-inspired interfaces.
 - 🌱 Learning: Android development, web technologies, AI and creative design.
-- 💬 Ask Me About: Android apps, websites, AI tools, UI design and gaming.
+- 💬 Ask Me About: Android apps, websites, AI tools, UI design
 - ⚡ Fun Fact: I love transforming simple ideas into something creative and useful.
 
 🚀 My Projects
