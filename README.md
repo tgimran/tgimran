@@ -29,35 +29,29 @@ I'm a developer, creator and gamer from India. I write my code with AI agents: I
 
 ---
 
-🚀 My Projects
-
-Project| Description
-🎧 Slowedfy| A platform for creating Slowed + Reverb music.
-✨ Restyle Text| A creative text styling and symbol utility project.
-🌐 Personal Projects| Websites, experiments and other digital creations.
-
 ---
 
-🤖 My AI-Powered Development Workflow
+🤖 How I Build with AI Agents
 
-I enjoy using AI tools to speed up development, explore ideas and improve my projects.
+<div align="center">IDEA → GENERATE → REVIEW → SHIP
 
-Step| Process
-01. Idea| Plan the concept, features and user experience.
-02. Design| Create the interface and visual direction.
-03. Build| Develop with coding tools and AI assistance.
-04. Test| Check functionality, compatibility and performance.
-05. Improve| Fix bugs, refine the design and add improvements.
-06. Publish| Deploy websites and share completed projects.
+</div>Step| What happens
+01 · Brief| I say what I want in plain words, with the details that matter.
+02 · Generate| The agent writes and edits the code.
+03 · Review| I read the changes and run the app.
+04 · Ship| I fix what is wrong, then push it to GitHub.
 
-AI Tools & Platforms
+🧠 The Agents I Use
 
-- ChatGPT
-- Google Gemini
-- Claude
-- Google AI Studio
-- AI-powered coding assistants
+Category| Tools
+Coding agents| Claude Code, Codex
+AI code editors and studios| Cursor, Windsurf, Google Antigravity, Google AI Studio
+Chat assistants| ChatGPT, Claude, Gemini
+App builders| Replit Agent, Lovable, Bolt.new
 
+<div align="center"><br>HUMAN IDEAS × AI EXECUTION
+
+</div>---
 ---
 
 💻 Tech Stack & Interests
