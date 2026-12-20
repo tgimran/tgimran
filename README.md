@@ -29,30 +29,64 @@ I'm a developer, creator and gamer from India. I write my code with AI agents: I
 
 ---
 
----
+🤖 How I Build With AI Agents
 
-🤖 How I Build with AI Agents
+<div align="center">FROM IDEA TO CODE • POWERED BY AI
 
-<div align="center">IDEA → GENERATE → REVIEW → SHIP
+I turn ideas into working projects with AI agents, coding tools and my own review process.
 
-</div>Step| What happens
-01 · Brief| I say what I want in plain words, with the details that matter.
-02 · Generate| The agent writes and edits the code.
-03 · Review| I read the changes and run the app.
-04 · Ship| I fix what is wrong, then push it to GitHub.
+</div>⚡ My Development Workflow
 
-🧠 The Agents I Use
+<table width="100%">
+  <tr>
+    <td width="65">
+      <h2>01</h2>
+    </td>
+    <td>
+      **💡 BRIEF**  I say what I want in plain words, with the details that matter.
+</td>
 
-Category| Tools
-Coding agents| Claude Code, Codex
-AI code editors and studios| Cursor, Windsurf, Google Antigravity, Google AI Studio
-Chat assistants| ChatGPT, Claude, Gemini
-App builders| Replit Agent, Lovable, Bolt.new
+  </tr>
+  <tr>
+    <td>
+      <h2>02</h2>
+    </td>
+    <td>
+      **⚙️ GENERATE**  The agent writes and edits the code.
+</td>
 
-<div align="center"><br>HUMAN IDEAS × AI EXECUTION
+  </tr>
+  <tr>
+    <td>
+      <h2>03</h2>
+    </td>
+    <td>
+      **🔍 REVIEW**  I read the changes and run the app.
+</td>
+
+  </tr>
+  <tr>
+    <td>
+      <h2>04</h2>
+    </td>
+    <td>
+      **🚀 SHIP**  I fix what is wrong, then push it to GitHub.
+</td>
+
+  </tr>
+</table>🧠 The Agents I Use
+
+<div align="center">MY AI DEVELOPMENT TOOLKIT
+
+</div>Category| Tools
+🤖 Coding Agents| Claude Code, Codex
+💻 AI Code Editors & Studios| Cursor, Windsurf, Google Antigravity, Google AI Studio
+💬 Chat Assistants| ChatGPT, Claude, Gemini
+🛠️ App Builders| Replit Agent, Lovable, Bolt.new
+
+<div align="center"><br>HUMAN IDEAS × AI EXECUTION × MY REVIEW
 
 </div>---
----
 
 💻 Tech Stack & Interests
 
