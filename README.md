@@ -4,7 +4,8 @@ GW IMRAN
   <img src="https://placehold.co/1200x300/0d0d0f/ffffff?text=TG+IMRAN+%7C+DEVELOPER+%E2%80%A2+CREATOR+%E2%80%A2+GAMER" alt="TG IMRAN Banner" width="100%">
 </a><br>Hi, I'm GW IMRAN 👋
 
-Working With Trending Ai
+Working With Ai
+
 <br><a href="https://www.youtube.com/@GW_IMRAN">
   <img src="https://img.shields.io/badge/YouTube-GW_IMRAN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
