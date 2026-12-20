@@ -1,50 +1,54 @@
-<div align="center"><a href="https://www.youtube.com/@GW_IMRAN">
-  <img src="https://placehold.co/1200x300/0d0d0f/ffffff?text=TG+IMRAN+%7C+DEVELOPER+%E2%80%A2+CREATOR+%E2%80%A2+GAMER" alt="TG IMRAN Banner" width="100%">
+<div align="center">  <!-- ═══════════════ PROFILE BANNER ═══════════════ -->  <a href="https://www.youtube.com/@GW_IMRAN">
+    <img src="./assets/tg-imran-banner.png" alt="TG IMRAN — Developer, Creator and Gamer" width="100%">
+  </a>  <br>Hi, I'm GW IMRAN 👋
 
-</a><br>Hi, I'm GW IMRAN 👋
+AI-Agent Developer · Android Developer · Creator · Gamer · Editor
 
-Al-agent developer│Android │Creator│Gamer│Editor
+Building digital experiences with AI, creativity and technology.
 
-<br><a href="https://www.youtube.com/@GW_IMRAN">
-  <img src="https://img.shields.io/badge/YouTube-GW_IMRAN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-</a>
-<a href="https://www.instagram.com/gw_imran_23/">
-  <img src="https://img.shields.io/badge/Instagram-gw__imran__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-<a href="https://www.facebook.com/gwimran23/">
-  <img src="https://img.shields.io/badge/Facebook-GW_IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-</a></div>---
+  <br>  <a href="https://www.youtube.com/@GW_IMRAN">
+    <img src="https://img.shields.io/badge/YouTube-GW__IMRAN-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://www.instagram.com/gw_imran_23/">
+    <img src="https://img.shields.io/badge/Instagram-gw__imran__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://www.facebook.com/gwimran23/">
+    <img src="https://img.shields.io/badge/Facebook-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+  <a href="https://github.com/tgimran">
+    <img src="https://img.shields.io/badge/GitHub-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a><br><br>
+
+  <img src="https://komarev.com/ghpvc/?username=tgimran&style=flat-square&color=ff4a52&label=PROFILE+VIEWS" alt="Profile Views"></div>---
 
 👨‍💻 About Me
 
-I'm a developer, creator and gamer from India. I write my code with AI agents: I tell them what to build, read what they produce, test it and ship it. Android apps are what I'm making day to day right now, and I build websites and web apps too
+I'm a developer, creator and gamer from India, passionate about building useful digital products and exploring modern technology.
 
-•🔭 Working on: Android apps and websites, built together with AI agents
-•🤝 Collaborating: looking to team up on Android projects. Bring an idea and let's talk
+I work with AI agents to transform ideas into functional applications and websites. My approach combines AI-assisted coding with human creativity, testing and continuous improvement.
 
-•🙋 Looking for help: from anyone. I learn fastest from other
-people, so advice is always welcome
-•🌱 Learning: everything. Code, design, video and games all feed into each other
-
-•💬 Ask me about: my projects, AI-agent workflows, websites, Android and games
-
-•⚡ Fun fact: I'm a creator, a developer and a gamer
+- 🔭 Currently Working On: Android applications, websites and web apps.
+- 🤖 Development Approach: AI-assisted development with human-guided workflows.
+- 🤝 Open To: Collaborating on Android and creative development projects.
+- 🌱 Currently Learning: Programming, UI/UX design, AI tools and modern technologies.
+- 💬 Ask Me About: AI agents, Android development, websites, creative projects and gaming.
+- ⚡ Interests: Technology, creativity, gaming and digital innovation.
 
 ---
 
-🤖 How I Build with AI Agents
+🤖 How I Build With AI Agents
 
-I use AI agents and modern development platforms to turn ideas into functional digital products — from initial planning and code generation to testing and deployment.
+I use modern AI agents and development platforms to turn ideas into working digital products — from planning and generating code to reviewing, testing and deployment.
 
 ⚡ My Development Workflow
 
 Stage| Process| What Happens
-01| 💡 Brief| I describe what I want in plain words, with the details that matter.
-02| ⚙️ Generate| The AI agent writes, modifies and organizes the code.
-03| 🔍 Review| I inspect the changes, review the code and run the application.
-04| 🚀 Ship| I fix issues, refine the result and push the project to GitHub.
+01| 💡 Brief| I describe the idea, requirements and expected results.
+02| ⚙️ Generate| AI agents write, modify and organize the code.
+03| 🔍 Review| I inspect the changes, review the code and test the application.
+04| 🚀 Ship| I fix issues, refine the product and push the project to GitHub.
 
-🧠 The AI Agents & Tools I Use
+🧠 AI Agents & Development Tools
 
 01 · Coding Agents
 
@@ -53,7 +57,7 @@ Stage| Process| What Happens
     <img src="https://img.shields.io/badge/Claude_Code-1F1F1F?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
   </a>
   <a href="https://openai.com/codex/">
-    <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
+    <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex">
   </a>
 </p>02 · AI Code Editors & Studios
 
@@ -96,20 +100,44 @@ Stage| Process| What Happens
   </a>
 </p>---
 
-💻 My Development Philosophy
+💻 Development Philosophy
 
-AI-assisted development. Human-guided creativity.
+<div align="center">AI-Assisted Development.
 
-I use AI to accelerate development, explore possibilities and simplify complex tasks while keeping the final review, quality and direction under my control.
+Human-Guided Creativity.
+
+Build smarter. Create better. Keep innovating.
+
+</div>I use AI to accelerate development, explore new possibilities and simplify complex tasks.
+
+AI helps me build faster, but the final direction, review, testing and quality remain under my control.
 
 ---
 
-💻 Tech Stack & Interests
+🛠️ Tech Stack & Interests
 
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,kotlin,java,dart,flutter,firebase,py,php,bootstrap,tailwind,wordpress,vercel,cloudflare,supabase,mysql,sqlite,git,github,figma,ps,pr,unity,unreal&perline=9" alt="Technology stack"></div>Category| Technologies & Tools
+Languages & Programming
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,php,java,kotlin,dart" alt="Programming Languages">
+</p>Frameworks & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,bootstrap,tailwind,firebase,supabase" alt="Frameworks and Development">
+</p>Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vercel,cloudflare,git,github" alt="Databases and Infrastructure">
+</p>Design, Editing & Creative Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,pr,unity,unreal" alt="Creative Tools">
+</p>Technology Overview
+
+Category| Technologies & Tools
 Web Development| HTML, CSS, JavaScript, TypeScript
 Android Development| Kotlin, Java, Flutter, Dart
-Programming| Python, PHP, JavaScript
+Programming| Python, PHP
 Frameworks & UI| Flutter, Bootstrap, Tailwind CSS
 Backend & Database| Firebase, Supabase, MySQL, SQLite
 Hosting & Deployment| Vercel, Cloudflare
@@ -121,55 +149,52 @@ Gaming & Creative| Unity, Unreal Engine
 
 📊 GitHub Statistics
 
-<div align="center"><a href="https://github.com/tgimran">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="TG IMRAN GitHub Statistics">
-</a>
-<a href="https://github.com/tgimran">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
-</a><br><br>
+<div align="center">  <a href="https://github.com/tgimran">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117&include_all_commits=true" alt="TG IMRAN GitHub Statistics">
+  </a>  <a href="https://github.com/tgimran">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
+  </a><br><br>
 
-<a href="https://github.com/tgimran">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="TG IMRAN GitHub Contribution Streak" width="100%">
-</a></div>---
+  <a href="https://github.com/tgimran">
+    <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="GitHub Contribution Streak">
+  </a></div>---
 
 🌐 Find Me Online
 
-<div align="center">Connect With Me
+<div align="center">Let's Connect & Create Something Amazing!
 
-<p>
-  <a href="https://www.youtube.com/@GW_IMRAN">
+  <br>  <a href="https://www.youtube.com/@GW_IMRAN">
     <img src="https://img.shields.io/badge/YOUTUBE-GW__IMRAN-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/gw_imran_23/">
+  </a>  <a href="https://www.instagram.com/gw_imran_23/">
     <img src="https://img.shields.io/badge/INSTAGRAM-GW__IMRAN__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p><p>
-  <a href="https://www.facebook.com/gwimran23/">
+  </a>  <br>  <a href="https://www.facebook.com/gwimran23/">
     <img src="https://img.shields.io/badge/FACEBOOK-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
-  &nbsp;
-  <a href="https://github.com/tgimran">
+  </a>  <a href="https://github.com/tgimran">
     <img src="https://img.shields.io/badge/GITHUB-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p><br>CONNECT • FOLLOW • EXPLORE
+  </a><br><br>
+
+CONNECT · FOLLOW · EXPLORE
 
 </div>---
 
 ❤️ Support My Work
 
-If you like my projects, creations or content, consider supporting my work.
+If you enjoy my projects, creations or content, your support means a lot.
 
-Your support motivates me to create more applications, websites and creative digital experiences.
+Every bit of encouragement motivates me to keep learning, building applications, developing websites and creating new digital experiences.
+
+Thank you for being part of the journey!
 
 ---
 
-<div align="center">BUILD • CREATE • INNOVATE
+<div align="center">BUILD · CREATE · INNOVATE
 
-Thanks for visiting my GitHub profile! ⭐
+Turning ideas into digital experiences.
 
-Feel free to explore my repositories, check out my projects and connect with me.
+  <br>Thanks for visiting my GitHub profile! ⭐
 
-<br>© GW IMRAN · Made with ❤️ in India
+Feel free to explore my repositories, discover my projects and connect with me.
+
+  <br><sub>© GW IMRAN · Developed and maintained with ❤️ in India</sub>
 
 </div>
