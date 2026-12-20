@@ -19,12 +19,12 @@ Hi! I'm a developer, creator and gamer from India. I enjoy building digital prod
 
 I use AI agents to assist with development, while keeping the creative direction, code review, testing and final decisions under my control.
 
-• 🔭 Working On: Android applications, websites and web apps
-• 🤖 Development: AI-assisted coding and agent-based workflows
-• 🤝 Collaboration: Open to Android and creative development projects
-• 🌱 Learning: Programming, UI/UX design, AI tools and modern technologies
-• 💬 Ask Me About: AI agents, Android, websites, gaming and my projects
-• ⚡ Interests: Technology, creativity, gaming and digital innovation
+- 🔭 Working On: Android applications, websites and web apps
+- 🤖 Development: AI-assisted coding and agent-based workflows
+- 🤝 Collaboration: Open to Android and creative development projects
+- 🌱 Learning: Programming, UI/UX design, AI tools and modern technologies
+- 💬 Ask Me About: AI agents, Android, websites, gaming and my projects
+- ⚡ Interests: Technology, creativity, gaming and digital innovation
 
 ---
 
