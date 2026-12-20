@@ -15,9 +15,9 @@ Mohammad Imran
 
 👨‍💻 About Me
 
-Hi! I'm a developer, creator and gamer from India. I enjoy building digital products, exploring modern technologies and turning creative ideas into functional applications.
+Hi! I'm a developer, creator and gamer from India. I enjoy building digital products, exploring modern technologies and turning creative ideas into functional applications
 
-I use AI agents to assist with development, while keeping the creative direction, code review, testing and final decisions under my control.
+I use AI agents to assist with development, while keeping the creative direction, code review, testing and final decisions under my control
 
 - 🔭 Working On: Android applications, websites and web apps
 - 🤖 Development: AI-assisted coding and agent-based workflows
@@ -30,15 +30,15 @@ I use AI agents to assist with development, while keeping the creative direction
 
 🤖 How I Build With AI Agents
 
-I use AI agents and modern development platforms to transform ideas into functional digital products.
+I use AI agents and modern development platforms to transform ideas into functional digital products
 
 ⚡ My Development Workflow
 
 Stage| Process| What Happens
-01| 💡 Brief| Describe the idea and requirements.
-02| ⚙️ Generate| AI agents write and organize the code.
-03| 🔍 Review| Inspect changes and test the application.
-04| 🚀 Ship| Fix issues, refine the product and push to GitHub.
+01| 💡 Brief| Describe the idea and requirements
+02| ⚙️ Generate| AI agents write and organize the code
+03| 🔍 Review| Inspect changes and test the application
+04| 🚀 Ship| Fix issues, refine the product and push to GitHub
 
 🧠 AI Agents & Development Tools
 
@@ -74,11 +74,11 @@ Stage| Process| What Happens
 
 Human-Guided Creativity
 
-Build smarter. Create better. Keep innovating.
+Build smarter. Create better. Keep innovating
 
-</div>I use AI to accelerate development, explore possibilities and simplify complex tasks.
+</div>I use AI to accelerate development, explore possibilities and simplify complex tasks
 
-AI assists the process, but the final direction, quality, testing and decisions remain under my control.
+AI assists the process, but the final direction, quality, testing and decisions remain under my control
 
 ---
 
@@ -141,7 +141,7 @@ Gaming & Creative| Unity, Unreal Engine
 
 ❤️ Support My Work
 
-If you enjoy my projects, creations or content, your support motivates me to keep learning and building.
+If you enjoy my projects, creations or content, your support motivates me to keep learning and building
 
 Thank you for supporting my journey in technology and creativity!
 
@@ -149,11 +149,11 @@ Thank you for supporting my journey in technology and creativity!
 
 <div align="center">BUILD · CREATE · INNOVATE
 
-Turning ideas into digital experiences.
+Turning ideas into Reality
 
 Thanks for visiting my GitHub profile! ⭐
 
-Feel free to explore my repositories, discover my projects and connect with me.
+Feel free to explore my repositories, discover my projects and connect with me
 
 <br><sub>© GW IMRAN · Made with ❤️ in India</sub>
 
