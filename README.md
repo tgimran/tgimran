@@ -28,16 +28,56 @@ I use AI agents to assist with development, while keeping the creative direction
 
 🤖 How I Build With AI Agents
 
-I use AI agents and modern development platforms to transform ideas into functional digital products
+I combine AI agents and modern development platforms to transform ideas into functional digital products — from initial planning to development, testing and deployment.
 
 ⚡ My Development Workflow
 
-Stage| Process| What Happens
-01| 💡 Brief| Describe the idea and requirements
-02| ⚙️ Generate| AI agents write and organize the code
-03| 🔍 Review| Inspect changes and test the application
-04| 🚀 Ship| Fix issues, refine the product and push to GitHub
-
+<p align="center">
+  <b>IDEA → GENERATE → REVIEW → SHIP</b>
+</p><div align="center">
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <br>
+        <img src="https://img.shields.io/badge/01-GOLD-CAA84A?style=for-the-badge" alt="Step 01">
+        <h3>💡 Brief</h3>
+        <b>Planning & Ideas</b>
+        <br><br>
+        Define the idea, requirements and expected outcome.
+        <br><br>
+      </td>
+      <td align="center" width="25%">
+        <br>
+        <img src="https://img.shields.io/badge/02-GOLD-CAA84A?style=for-the-badge" alt="Step 02">
+        <h3>⚙️ Generate</h3>
+        <b>AI Development</b>
+        <br><br>
+        AI agents generate, modify and organize the code.
+        <br><br>
+      </td>
+      <td align="center" width="25%">
+        <br>
+        <img src="https://img.shields.io/badge/03-GOLD-CAA84A?style=for-the-badge" alt="Step 03">
+        <h3>🔍 Review</h3>
+        <b>Testing & Quality</b>
+        <br><br>
+        Review code, identify issues and test the application.
+        <br><br>
+      </td>
+      <td align="center" width="25%">
+        <br>
+        <img src="https://img.shields.io/badge/04-GOLD-CAA84A?style=for-the-badge" alt="Step 04">
+        <h3>🚀 Ship</h3>
+        <b>Launch & Deploy</b>
+        <br><br>
+        Refine the product and publish the project on GitHub.
+        <br><br>
+      </td>
+    </tr>
+  </table>
+</div><p align="center">
+  <i>From a simple idea to a working digital product.</i>
+</p>
 🧠 AI Agents & Development Tools
 
 01 · Coding Agents
