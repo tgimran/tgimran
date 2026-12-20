@@ -21,9 +21,13 @@ I'm a developer, creator and gamer from India. I write my code with AI agents: I
 
 •🔭 Working on: Android apps and websites, built together with AI agents
 •🤝 Collaborating: looking to team up on Android projects. Bring an idea and let's talk
-•🙋 Looking for help: from anyone. I learn fastest from other people, so advice is always welcome
+
+•🙋 Looking for help: from anyone. I learn fastest from other
+people, so advice is always welcome
 •🌱 Learning: everything. Code, design, video and games all feed into each other
+
 •💬 Ask me about: my projects, AI-agent workflows, websites, Android and games
+
 •⚡ Fun fact: I'm a creator, a developer and a gamer
 
 ---
