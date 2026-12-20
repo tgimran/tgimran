@@ -29,64 +29,77 @@ I'm a developer, creator and gamer from India. I write my code with AI agents: I
 
 ---
 
-🤖 How I Build With AI Agents
+🤖 How I Build with AI Agents
 
-<div align="center">FROM IDEA TO CODE • POWERED BY AI
+I use AI agents and modern development platforms to turn ideas into functional digital products — from initial planning and code generation to testing and deployment.
 
-I turn ideas into working projects with AI agents, coding tools and my own review process.
+⚡ My Development Workflow
 
-</div>⚡ My Development Workflow
+Stage| Process| What Happens
+01| 💡 Brief| I describe what I want in plain words, with the details that matter.
+02| ⚙️ Generate| The AI agent writes, modifies and organizes the code.
+03| 🔍 Review| I inspect the changes, review the code and run the application.
+04| 🚀 Ship| I fix issues, refine the result and push the project to GitHub.
 
-<table width="100%">
-  <tr>
-    <td width="65">
-      <h2>01</h2>
-    </td>
-    <td>
-      **💡 BRIEF**  I say what I want in plain words, with the details that matter.
-</td>
+🧠 The AI Agents & Tools I Use
 
-  </tr>
-  <tr>
-    <td>
-      <h2>02</h2>
-    </td>
-    <td>
-      **⚙️ GENERATE**  The agent writes and edits the code.
-</td>
+01 · Coding Agents
 
-  </tr>
-  <tr>
-    <td>
-      <h2>03</h2>
-    </td>
-    <td>
-      **🔍 REVIEW**  I read the changes and run the app.
-</td>
+<p>
+  <a href="https://claude.com/product/claude-code">
+    <img src="https://img.shields.io/badge/Claude_Code-1F1F1F?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code">
+  </a>
+  <a href="https://openai.com/codex/">
+    <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="Codex">
+  </a>
+</p>02 · AI Code Editors & Studios
 
-  </tr>
-  <tr>
-    <td>
-      <h2>04</h2>
-    </td>
-    <td>
-      **🚀 SHIP**  I fix what is wrong, then push it to GitHub.
-</td>
+<p>
+  <a href="https://cursor.com/">
+    <img src="https://img.shields.io/badge/Cursor-171717?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
+  </a>
+  <a href="https://windsurf.com/">
+    <img src="https://img.shields.io/badge/Windsurf-0B172A?style=for-the-badge&logo=windsurf&logoColor=white" alt="Windsurf">
+  </a>
+  <a href="https://antigravity.google/">
+    <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity">
+  </a>
+  <a href="https://aistudio.google.com/">
+    <img src="https://img.shields.io/badge/Google_AI_Studio-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio">
+  </a>
+</p>03 · AI Chat Assistants
 
-  </tr>
-</table>🧠 The Agents I Use
+<p>
+  <a href="https://chatgpt.com/">
+    <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  </a>
+  <a href="https://claude.ai/">
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+  </a>
+  <a href="https://gemini.google.com/">
+    <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  </a>
+</p>04 · AI App Builders
 
-<div align="center">MY AI DEVELOPMENT TOOLKIT
+<p>
+  <a href="https://replit.com/">
+    <img src="https://img.shields.io/badge/Replit_Agent-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit Agent">
+  </a>
+  <a href="https://lovable.dev/">
+    <img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=lovable&logoColor=white" alt="Lovable">
+  </a>
+  <a href="https://bolt.new/">
+    <img src="https://img.shields.io/badge/Bolt.new-000000?style=for-the-badge&logo=bolt&logoColor=white" alt="Bolt.new">
+  </a>
+</p>---
 
-</div>Category| Tools
-🤖 Coding Agents| Claude Code, Codex
-💻 AI Code Editors & Studios| Cursor, Windsurf, Google Antigravity, Google AI Studio
-💬 Chat Assistants| ChatGPT, Claude, Gemini
-🛠️ App Builders| Replit Agent, Lovable, Bolt.new
+💻 My Development Philosophy
 
-<div align="center"><br>HUMAN IDEAS × AI EXECUTION × MY REVIEW
+AI-assisted development. Human-guided creativity.
 
-</div>---
+I use AI to accelerate development, explore possibilities and simplify complex tasks while keeping the final review, quality and direction under my control.
+
+---
 
 💻 Tech Stack & Interests
 
