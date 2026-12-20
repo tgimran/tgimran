@@ -20,17 +20,14 @@ Building creative digital experiences through technology, design and innovation.
 
 👨‍💻 About Me
 
-I'm GW IMRAN, a developer, digital creator and gaming enthusiast from India. I enjoy turning creative ideas into functional digital products using modern technologies and AI-powered development tools.
+I'm a developer, creator and gamer from India. I write my code with AI agents: I tell them what to build, read what they produce, test it and ship it. Android apps are what I'm making day to day right now, and I build websites and web apps too
 
-My interests include Android application development, website development, UI/UX design, AI tools, gaming and digital content creation.
-
-- 🔭 Currently Working On: Android applications, websites and creative digital projects.
-- 🚀 Building: Musicals, Slowedfy, TG Shop and other personal projects.
-- 🤖 AI & Technology: Exploring AI-assisted coding and modern development workflows.
-- 🎨 Design Interests: Premium UI, Liquid Glass, Glassmorphism and iOS-inspired interfaces.
-- 🌱 Learning: Android development, web technologies, AI and creative design.
-- 💬 Ask Me About: Android apps, websites, AI tools, UI design
-- ⚡ Fun Fact: I love transforming simple ideas into something creative and useful.
+•🔭 Working on: Android apps and websites, built together with AI agents
+•🤝 Collaborating: looking to team up on Android projects. Bring an idea and let's talk
+•🙋 Looking for help: from anyone. I learn fastest from other people, so advice is always welcome
+•🌱 Learning: everything. Code, design, video and games all feed into each other
+•💬 Ask me about: my projects, AI-agent workflows, websites, Android and games
+•⚡ Fun fact: I'm a creator, a developer and a gamer
 
 ---
 
