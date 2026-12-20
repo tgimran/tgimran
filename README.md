@@ -9,7 +9,7 @@ Mohammad Imran
 <a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/Facebook-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://github.com/tgimran"><img src="https://img.shields.io/badge/GitHub-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-</div>---
+</div>
 
 👨‍💻 About Me
 
@@ -24,7 +24,6 @@ I use AI agents to assist with development, while keeping the creative direction
 - 💬 Ask Me About: AI agents, Android, websites, gaming and my projects
 - ⚡ Interests: Technology, creativity, gaming and digital innovation
 
----
 
 🤖 How I Build With AI Agents
 
@@ -104,21 +103,19 @@ I combine AI agents and modern development platforms to transform ideas into fun
 <a href="https://replit.com/"><img src="https://img.shields.io/badge/Replit_Agent-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit Agent"></a>
 <a href="https://lovable.dev/"><img src="https://img.shields.io/badge/Lovable-FF69B4?style=for-the-badge&logo=lovable&logoColor=white" alt="Lovable"></a>
 <a href="https://bolt.new/"><img src="https://img.shields.io/badge/Bolt.new-000000?style=for-the-badge&logo=bolt&logoColor=white" alt="Bolt.new"></a>
-</p>---
+</p>
 
 💡 Development Philosophy
 
-<div align="center">AI-Assisted Development
+<div align="left">AI-Assisted Development
 
 Human-Guided Creativity
-
 Build smarter. Create better. Keep innovating
 
 </div>I use AI to accelerate development, explore possibilities and simplify complex tasks
 
 AI assists the process, but the final direction, quality, testing and decisions remain under my control
 
----
 
 🛠️ Tech Stack & Interests
 
@@ -149,10 +146,8 @@ Version Control| Git, GitHub
 Design & Editing| Figma, Photoshop, Premiere Pro
 Gaming & Creative| Unity, Unreal Engine
 
----
 
 📊 GitHub Statistics
-
 <div align="center"><a href="https://github.com/tgimran">
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics">
 </a><a href="https://github.com/tgimran">
@@ -161,38 +156,26 @@ Gaming & Creative| Unity, Unreal Engine
 
 <a href="https://github.com/tgimran">
 <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="GitHub Contribution Streak">
-</a></div>---
+</a></div>
 
-🌐 Find Me Online
 
 <div align="center">Connect With Me
 
 <a href="https://www.youtube.com/@GW_IMRAN"><img src="https://img.shields.io/badge/YOUTUBE-GW__IMRAN-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://www.instagram.com/gw_imran_23/"><img src="https://img.shields.io/badge/INSTAGRAM-GW__IMRAN__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-
 <br><a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/FACEBOOK-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://github.com/tgimran"><img src="https://img.shields.io/badge/GITHUB-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-<br>CONNECT · FOLLOW · EXPLORE
 
-</div>---
+</div>
 
-❤️ Support My Work
+<div align="center">Turning ideas into Reality
 
-If you enjoy my projects, creations or content, your support motivates me to keep learning and building
+<div align="center">Thanks for visiting my GitHub profile! ⭐
 
-Thank you for supporting my journey in technology and creativity!
+<div align="center">Feel free to explore my repositories, discover my projects and connect with me
 
----
-
-<div align="center">BUILD · CREATE · INNOVATE
-
-Turning ideas into Reality
-
-Thanks for visiting my GitHub profile! ⭐
-
-Feel free to explore my repositories, discover my projects and connect with me
-
+<div align="center">If you enjoy my projects, creations or content, your support motivates me to keep learning and building
 <br><sub>© GW IMRAN · Made with ❤️ in India</sub>
 
 </div>
