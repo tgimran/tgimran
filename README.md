@@ -82,19 +82,40 @@ Gaming & Creative| Unity, Unreal Engine
 
 📊 GitHub Statistics
 
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="TG IMRAN GitHub Statistics"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages"><br><br>
+<div align="center"><a href="https://github.com/tgimran">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="TG IMRAN GitHub Statistics">
+</a>
+<a href="https://github.com/tgimran">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
+</a><br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="TG IMRAN GitHub Contribution Streak" width="100%"></div>---
+<a href="https://github.com/tgimran">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgimran&theme=dark&hide_border=true&background=0D1117&ring=ff4a52&fire=ff4a52&currStreakLabel=ff4a52" alt="TG IMRAN GitHub Contribution Streak" width="100%">
+</a></div>---
 
 🌐 Find Me Online
 
-Platform| Profile
-🎬 YouTube| "@GW_IMRAN" (https://www.youtube.com/@GW_IMRAN)
-📸 Instagram| "@gw_imran_23" (https://www.instagram.com/gw_imran_23/)
-📘 Facebook| "@gwimran23" (https://www.facebook.com/gwimran23/)
-💻 GitHub| "@tgimran" (https://github.com/tgimran)
+<div align="center">Connect With Me
 
----
+<p>
+  <a href="https://www.youtube.com/@GW_IMRAN">
+    <img src="https://img.shields.io/badge/YOUTUBE-GW__IMRAN-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/gw_imran_23/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-GW__IMRAN__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p><p>
+  <a href="https://www.facebook.com/gwimran23/">
+    <img src="https://img.shields.io/badge/FACEBOOK-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+  &nbsp;
+  <a href="https://github.com/tgimran">
+    <img src="https://img.shields.io/badge/GITHUB-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p><br>CONNECT • FOLLOW • EXPLORE
+
+</div>---
 
 ❤️ Support My Work
 
@@ -110,6 +131,6 @@ Thanks for visiting my GitHub profile! ⭐
 
 Feel free to explore my repositories, check out my projects and connect with me.
 
-© GW IMRAN · Made with ❤️ in India
+<br>© GW IMRAN · Made with ❤️ in India
 
 </div>
