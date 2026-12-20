@@ -1,5 +1,3 @@
-GW IMRAN
-
 <div align="center"><a href="https://www.youtube.com/@GW_IMRAN">
   <img src="https://placehold.co/1200x300/0d0d0f/ffffff?text=TG+IMRAN+%7C+DEVELOPER+%E2%80%A2+CREATOR+%E2%80%A2+GAMER" alt="TG IMRAN Banner" width="100%">
 </a><br>Hi, I'm GW IMRAN 👋
