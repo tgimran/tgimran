@@ -11,7 +11,7 @@ Mohammad Imran
 
 </div>
 
-👨‍💻 About Me 
+👨‍💻 About Me
 
 Hi! I'm a developer, creator and gamer from India. I enjoy building digital products, exploring modern technologies and turning creative ideas into functional applications
 
