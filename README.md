@@ -6,7 +6,7 @@ Mohammad Imran
 
 <a href="https://www.youtube.com/@GW_IMRAN"><img src="https://img.shields.io/badge/YouTube-GW__IMRAN-red?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://www.instagram.com/gw_imran_23/"><img src="https://img.shields.io/badge/Instagram-gw__imran__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/Facebook-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/Facebook-GWIMRAN23-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://github.com/tgimran"><img src="https://img.shields.io/badge/GitHub-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
@@ -162,8 +162,8 @@ Gaming & Creative| Unity, Unreal Engine
 <div align="center">Connect With Me
 
 <a href="https://www.youtube.com/@GW_IMRAN"><img src="https://img.shields.io/badge/YOUTUBE-GW__IMRAN-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://www.instagram.com/gw_imran_23/"><img src="https://img.shields.io/badge/INSTAGRAM-GW__IMRAN__23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<br><a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/FACEBOOK-GW__IMRAN-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://www.instagram.com/gw_imran_23/"><img src="https://img.shields.io/badge/INSTAGRAM-GW_IMRAN_23-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<br><a href="https://www.facebook.com/gwimran23/"><img src="https://img.shields.io/badge/FACEBOOK-GWIMRAN23-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 <a href="https://github.com/tgimran"><img src="https://img.shields.io/badge/GITHUB-TGIMRAN-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 
