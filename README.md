@@ -137,7 +137,7 @@ Languages & Programming
 <img src="https://skillicons.dev/icons?i=figma,ps,unity,unreal" alt="Design and Creative Tools">
 </p>
 
-<div align="center">📊GitHub Statistics📊
+<div align="center">📊 GitHub Statistics 📊
 <div align="center"><a href="https://github.com/tgimran">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics" />
 </a>
