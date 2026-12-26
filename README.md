@@ -135,26 +135,14 @@ Languages & Programming
 
 <p>
 <img src="https://skillicons.dev/icons?i=figma,ps,unity,unreal" alt="Design and Creative Tools">
-</p>Category| Technologies
-Web Development| HTML, CSS, JavaScript, TypeScript
-Android Development| Kotlin, Java, Flutter, Dart
-Programming| Python, PHP
-Frameworks & UI| Flutter, Bootstrap, Tailwind CSS
-Backend & Database| Firebase, Supabase, MySQL, SQLite
-Hosting & Deployment| Vercel, Cloudflare
-Version Control| Git, GitHub
-Design & Editing| Figma, Photoshop, Premiere Pro
-Gaming & Creative| Unity, Unreal Engine
-
+</p>
 
 📊 GitHub Statistics
-📊 GitHub Statistics
-
 <div align="center"><a href="https://github.com/tgimran">
-  <img height="180" src="https://github-readme-stats.slowedfy.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics" />
 </a>
 <a href="https://github.com/tgimran">
-  <img height="180" src="https://github-readme-stats.slowedfy.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages" />
 </a></div>
 
 
