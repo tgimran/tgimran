@@ -138,6 +138,9 @@ Languages & Programming
 </p>
 
 <div align="center">📊 GitHub Statistics 📊
+  <div align="center">
+  <img src="./assets/c-plus.svg" width="150" alt="C+ Grade">
+</div>
 <div align="center"><a href="https://github.com/tgimran">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics" />
 </a>
