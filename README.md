@@ -139,24 +139,8 @@ Languages & Programming
 
 <div align="center">📊 GitHub Statistics 📊
 <div align="center"><a href="https://github.com/tgimran">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
-</a><a href="https://github.com/tgimran">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&text_color=c9d1d9&bg_color=0d1117&hide=C" alt="Top Languages" />
-</a><br/><br/>
-
-<img src="https://img.shields.io/badge/C%2B-ff4a52?style=for-the-badge&labelColor=0d1117" alt="C+" /><br/><br/>
-
-<a href="https://github.com/tgimran">
-  <img src="https://img.shields.io/badge/MAINTAINED%20BY-GW%20IMRAN-ff4a52?style=flat-square&labelColor=0d1117" alt="Maintained by GW IMRAN" />
-</a></div>
-<a href="https://github.com/tgimran">
-  <img src="https://img.shields.io/badge/PROFILE-TG%20IMRAN-ff4a52?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="TG IMRAN Profile" />
-</a></div>
-
-<img src="https://img.shields.io/badge/C%2B-ff4a52?style=for-the-badge&labelColor=0d1117" alt="C+" /></div>
-<a href="https://github.com/tgimran">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117&hide=C" alt="Most Used Languages" />
-</a><br/><img src="https://img.shields.io/badge/C%2B-ff4a52?style=flat&labelColor=0d1117" alt="C+" /></div>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics" />
+</a>
 <a href="https://github.com/tgimran">
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages" />
 </a></div>
