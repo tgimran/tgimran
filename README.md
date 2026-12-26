@@ -143,6 +143,11 @@ Languages & Programming
 </a>
 <a href="https://github.com/tgimran">
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117&hide=C" alt="Most Used Languages" />
+</a><br/><br/>
+
+<img src="https://img.shields.io/badge/C%2B-ff4a52?style=for-the-badge&labelColor=0d1117" alt="C+" /></div>
+<a href="https://github.com/tgimran">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117&hide=C" alt="Most Used Languages" />
 </a><br/><img src="https://img.shields.io/badge/C%2B-ff4a52?style=flat&labelColor=0d1117" alt="C+" /></div>
 <a href="https://github.com/tgimran">
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages" />
