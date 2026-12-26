@@ -149,9 +149,9 @@ Gaming & Creative| Unity, Unreal Engine
 
 📊 GitHub Statistics
 <div align="center"><a href="https://github.com/tgimran">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics">
+<img height="180" src="https://github-readme-stats/api?username=tgimran&show_icons=true&theme=dark&hide_border=true&title_color=ff4a52&icon_color=ff4a52&bg_color=0d1117" alt="GitHub Statistics">
 </a><a href="https://github.com/tgimran">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
+<img height="180" src="https://github-readme-stats/api/top-langs/?username=tgimran&layout=compact&theme=dark&hide_border=true&title_color=ff4a52&bg_color=0d1117" alt="Most Used Languages">
 </a><br><br>
 
 <a href="https://github.com/tgimran">
